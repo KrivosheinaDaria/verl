@@ -1,4 +1,4 @@
-#fsdp_sft_trainer.py
+#fsdp_sft_trainer.py (наша версия)
 
 import os
 
